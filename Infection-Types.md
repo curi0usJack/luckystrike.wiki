@@ -57,5 +57,5 @@ Naughty! Both the .exe and a copy of Invoke-ReflectivePEInjection ([here](https:
 
 #### Infection Type: Pubprn.vbs
 
-Downloads your COM scriptlet from a URL you specify. Fires using pubprn.vbs (Microsoft signed). Discovered by @subtee and @enigma0x3. Example [here](https://github.com/subTee/windows-operating-system-archaeology/blob/master/Evasion/pubprn_injection.txt)
+Downloads your COM scriptlet from a URL you specify when you add the payload. Fires using pubprn.vbs (Microsoft signed). Discovered by @subtee and @enigma0x3. Example [here](https://github.com/subTee/windows-operating-system-archaeology/blob/master/Evasion/pubprn_injection.txt)
 
