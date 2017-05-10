@@ -34,5 +34,5 @@ _Please_ do not ask me why your Office install broke, or why PowerShell isn't wo
 
 I always welcome pull requests. But honestly, the best way to contribute is a new attack method. Best thing you could do is send me a working .xls or .doc file that pops calc in a novel way. I'll include the attack method into luckystrike. 
 
-curi0sjack [at] gmail [dot] com
+curi0sjack [at] gmail [dot] com  
 Twitter: @curi0usJack
