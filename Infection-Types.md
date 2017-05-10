@@ -4,7 +4,7 @@ The infection type is the "vehicle" by which the payload is delivered and execut
 
 Most infection types currently have a low detection rate (average, at the time of this writing, 4/36 detections on nodistribute.com. None of the "major players" - Symantec, McAfee, etc)
 
-As such, I'm going to display the infection types here based on the payload types they relate to.
+As such, I'm going to display the infection types here based on the [payload types](https://github.com/Shellntel/luckystrike/wiki/Payload-Types) they relate to.
 
 
 ## Payload Type: Shell Command
