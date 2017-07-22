@@ -17,7 +17,7 @@ Uses Wscript.Shell or Shell() to fire a Shell Command payload. Shell commands ru
 
 Takes the shell command and stores it in the document's metadata. A simple one-liner macro is used to call & fire the command. Low detection rate. Very handy for Empire stagers!  
 
-#### DDE Attack
+#### Infection Type: DDE Attack
 
 Macro-less attack that uses Excel's Dynamic Data Exchange (DDE) to fire your shell command. More info here: http://blog.securelayer7.net/how-to-perform-csv-excel-macro-injection/
 
