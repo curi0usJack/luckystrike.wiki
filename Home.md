@@ -15,9 +15,13 @@ _**Requirements**_
 
 To install, execute the following command from an **administrative** PowerShell prompt (Required to install the PSSQLite module). A luckystrike directory will be created automatically.
 
-    iex (new-object net.webclient).downloadstring('https://raw.githubusercontent.com/Shellntel/luckystrike/master/install.ps1')
+    iex (new-object net.webclient).downloadstring('https://git.io/v7kbp')
 
 To run, simply cd to the luckystrike directory, then .\luckystrike.ps1
+
+## Uprgrading
+
+Luckystrike will check for updates upon opening. You will be prompted to update. Any templates and payloads you have in the database are preserved.
 
 ## Issues
 
