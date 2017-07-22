@@ -1,6 +1,6 @@
 ## Scenario
 
-We want to embed a PowerShell-based Empire payload into a malicious Word document. In order to follow this walkthrough - have your empire payload handy.
+Embed a PowerShell-based Empire payload into a malicious Word document. In order to follow this walkthrough - have your empire payload handy.
 
 ## Process
 
